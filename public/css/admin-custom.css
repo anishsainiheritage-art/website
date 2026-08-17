@@ -1,0 +1,78 @@
+/* Custom Theme for Heritage CMS Admin Panel */
+
+/* Dark Sidebar */
+.fi-sidebar,
+.fi-sidebar-header,
+.fi-sidebar-nav {
+    background-color: #262000 !important; /* Specific color requested by user */
+    border: none !important;
+}
+
+/* Sidebar Links */
+.fi-sidebar-item-label {
+    color: #fdfbf7 !important;
+    font-weight: 400 !important;
+    font-family: 'Times New Roman', serif !important;
+    font-size: 1.05rem !important;
+}
+
+.fi-sidebar-item-icon {
+    color: #fdfbf7 !important;
+}
+
+.fi-sidebar-item-active > a,
+.fi-sidebar-item-active > button,
+.fi-sidebar-item-active .fi-sidebar-item-button {
+    background: linear-gradient(135deg, #b8915e 0%, #9c7847 100%) !important;
+    border-radius: 0.375rem !important;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-label,
+.fi-sidebar-item-active .fi-sidebar-item-icon {
+    color: #ffffff !important;
+}
+
+.fi-sidebar-item-button::after {
+    content: "›";
+    position: absolute;
+    right: 1rem;
+    color: #fdfbf7;
+    font-size: 1.25rem;
+    opacity: 0.5;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-button::after {
+    display: none;
+}
+
+/* Warm Off-White Main Background */
+.fi-main {
+    background-color: #fdfbf7 !important;
+}
+
+.fi-topbar {
+    background-color: #fdfbf7 !important;
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+/* Hide default page header (moved to topbar) */
+.fi-header {
+    display: none !important;
+}
+
+/* Widget Styling */
+.fi-wi-stats-overview-stat {
+    background-color: #ffffff !important;
+    border: 1px solid #f0e6d6 !important;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+}
+
+.fi-ta-record {
+    background-color: #ffffff !important;
+}
+
+.fi-ta-content {
+    background-color: #ffffff !important;
+    border: 1px solid #f0e6d6 !important;
+}
